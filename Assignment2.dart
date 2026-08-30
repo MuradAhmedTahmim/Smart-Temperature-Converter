@@ -15,11 +15,9 @@ void main() {
     print("7. Exit");
 
     stdout.write("Enter your choice: ");
-    String? input = stdin.readLineSync();
+    int n = int.parse(stdin.readLineSync()!);
 
-    int? n = int.parse(stdin.readLineSync()!);
-
-    if (n == null || n < 1 || n > 7) {
+    if (n < 1 || n > 7) {
       print("Invalid choice! Please enter a number between 1 and 7.\n");
       continue;
     }
@@ -87,7 +85,7 @@ void main() {
     stdout.write("\nDo you want to perform another conversion? (y/n): ");
     String? choice = stdin.readLineSync();
 
-    if (choice== 'n') {
+    if (choice == 'n') {
       print("\n====================================");
       print("            Thank You!");
       print("          Program Ended");
