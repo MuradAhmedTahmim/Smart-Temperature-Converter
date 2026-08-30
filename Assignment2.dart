@@ -31,6 +31,18 @@ void main() {
       print("====================================");
       break;
     }
+
+    double result;
+
+    if (n == 1) {
+      // Celsius to Fahrenheit
+      stdout.write("Enter temperature in Celsius: ");
+      double cel = double.parse(stdin.readLineSync()!);
+
+      result = (cel * 9 / 5) + 32;
+
+      print("$cel°C = $result°F");
+    } 
     
   }
 }
