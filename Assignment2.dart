@@ -23,5 +23,14 @@ void main() {
       print("Invalid choice! Please enter a number between 1 and 7.\n");
       continue;
     }
+
+     if (n == 7) {
+      print("\n====================================");
+      print("            Thank You!");
+      print("          Program Ended");
+      print("====================================");
+      break;
+    }
+    
   }
 }
