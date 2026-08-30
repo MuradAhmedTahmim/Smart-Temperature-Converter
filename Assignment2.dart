@@ -83,5 +83,18 @@ void main() {
 
       print("$kel K = $result°F");
     }
+
+    stdout.write("\nDo you want to perform another conversion? (y/n): ");
+    String? choice = stdin.readLineSync();
+
+    if (choice== 'n') {
+      print("\n====================================");
+      print("            Thank You!");
+      print("          Program Ended");
+      print("====================================");
+      break;
+    }
+
+    print("");
   }
 }
