@@ -24,7 +24,7 @@ void main() {
       continue;
     }
 
-     if (n == 7) {
+    if (n == 7) {
       print("\n====================================");
       print("            Thank You!");
       print("          Program Ended");
@@ -42,7 +42,46 @@ void main() {
       result = (cel * 9 / 5) + 32;
 
       print("$cel°C = $result°F");
-    } 
-    
+    } else if (n == 2) {
+      // Fahrenheit to Celsius
+      stdout.write("Enter temperature in Fahrenheit: ");
+      double far = double.parse(stdin.readLineSync()!);
+
+      result = (far - 32) * 5 / 9;
+
+      print("$far°F = $result°C");
+    } else if (n == 3) {
+      // Celsius to Kelvin
+      stdout.write("Enter temperature in Celsius: ");
+      double cel = double.parse(stdin.readLineSync()!);
+
+      result = cel + 273.15;
+
+      print("$cel°C = $result K");
+    } else if (n == 4) {
+      // Kelvin to Celsius
+      stdout.write("Enter temperature in Kelvin: ");
+      double kel = double.parse(stdin.readLineSync()!);
+
+      result = kel - 273.15;
+
+      print("$kel K = $result°C");
+    } else if (n == 5) {
+      // Fahrenheit to Kelvin
+      stdout.write("Enter temperature in Fahrenheit: ");
+      double far = double.parse(stdin.readLineSync()!);
+
+      result = (far - 32) * 5 / 9 + 273.15;
+
+      print("$far°F = $result K");
+    } else {
+      // Kelvin to Fahrenheit
+      stdout.write("Enter temperature in Kelvin: ");
+      double kel = double.parse(stdin.readLineSync()!);
+
+      result = (kel - 273.15) * 9 / 5 + 32;
+
+      print("$kel K = $result°F");
+    }
   }
 }
